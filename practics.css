@@ -1,0 +1,209 @@
+@charset "UTF-8";
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Brockmann", "Montserrat", "Brockmann", sans-serif;
+}
+
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  display: inline-block;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  padding-top: 36px;
+  align-items: center;
+  mix-blend-mode: difference;
+}
+.header .logo_section {
+  padding-left: 64px;
+  filter: invert(1);
+}
+.header .logo_section img {
+  height: 44px;
+}
+.header .menu {
+  display: flex;
+  gap: 40px;
+  font-size: 24px;
+  font-weight: 300;
+  padding-right: 64px;
+  color: #fff;
+}
+
+.main_copy {
+  width: 100%;
+  min-height: 71vh;
+  height: auto;
+  background: url("./img/background.jpg");
+  background-size: cover;
+  padding-top: 364px;
+  padding-left: 64px;
+}
+.main_copy .title {
+  font-size: 3vw;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 20px;
+}
+.main_copy .body_copy {
+  line-height: 1.7em;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+}
+
+.black_section {
+  background: #000;
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 10vh;
+  /* 화면 비율 기준으로 여백 최소화 */
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 180px;
+  padding-top: 150px;
+  color: #fff;
+}
+.container .container1 {
+  padding-left: 64px;
+}
+.container .container1 .contents_copy1 .contents_title {
+  font-size: 38px;
+  font-weight: 400;
+  color: #fff;
+}
+.container .container1 .contents_copy1 .contents_body {
+  font-size: 24px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.7em;
+  margin-top: 20px;
+}
+.container .container2 .contents_copy2 .contents_number {
+  font-size: 26px;
+  font-weight: 400;
+  color: #a8a8a8;
+}
+.container .container2 .contents_copy2 .contents_title {
+  font-size: 38px;
+  font-weight: 400;
+  color: #fff;
+  margin-top: 15px;
+}
+.container .container2 .contents_copy2 .contents_body {
+  font-size: 26px;
+  font-weight: 400;
+  color: #a8a8a8;
+  line-height: 1.7em;
+  margin-top: 20px;
+}
+.container .container3 {
+  padding-right: 64px;
+}
+.container .container3 .contents_copy3 .contents_number {
+  font-size: 26px;
+  font-weight: 400;
+  color: #a8a8a8;
+}
+.container .container3 .contents_copy3 .contents_title {
+  font-size: 38px;
+  font-weight: 400;
+  color: #fff;
+  margin-top: 15px;
+}
+.container .container3 .contents_copy3 .contents_body {
+  font-size: 26px;
+  font-weight: 400;
+  color: #a8a8a8;
+  line-height: 1.7em;
+  margin-top: 20px;
+}
+
+.product_items {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.product_items .work_items {
+  padding-left: 64px;
+  padding-right: 64px;
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 25px;
+}
+.product_items .work_items:first-child {
+  padding-top: 200px;
+}
+.product_items .work_items .work_item {
+  flex: 2;
+  position: relative;
+  overflow: hidden;
+}
+.product_items .work_items .work_item:hover .work_img img {
+  transform: scale(1.1);
+  opacity: 0.5;
+}
+.product_items .work_items .work_img {
+  /* 절대 금지! absolute 쓰면 흐름에서 빠져 레이아웃이 붕괴돼요 */
+  position: relative;
+  height: 600px;
+}
+.product_items .work_items .work_img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: transform 0.5s ease;
+  display: block;
+}
+.product_items .work_items .work_client {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  z-index: 2;
+  pointer-events: none;
+  /* 필요하면 대비 높이기: text-shadow로 가독성 보강 */
+  /* text-shadow: 0 1px 2px rgba(0,0,0,.35); */
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  padding-left: 64px;
+  padding-right: 64px;
+  box-sizing: border-box;
+  background: #000;
+  background-size: cover;
+  background-position: center;
+}
+.footer .clock {
+  font-size: 2vw;
+  font-weight: 400;
+  color: #fff;
+}
+.footer .footer_copy {
+  font-size: 8.5vw;
+  font-weight: 400;
+  color: #fff;
+}/*# sourceMappingURL=practics.css.map */
